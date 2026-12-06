@@ -1,0 +1,9 @@
+[package]
+name = "lite-client"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+k-chain-core = { path = "../../crates/core" }
+k-chain-network = { path = "../../crates/network" }

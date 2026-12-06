@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/core",
+    "examples/wallet",
+    "examples/lite-client",
+    "crates/network", "examples/bridge", "examples/client",
+]
+default-members = ["crates/core", "crates/network"]
