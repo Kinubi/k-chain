@@ -2,6 +2,7 @@
 name = "k-chain-core"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
 sha2 = { version = "0.11.3", default-features = false }
